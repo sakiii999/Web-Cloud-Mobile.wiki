@@ -2,8 +2,6 @@
 **Class ID:** 16
 **E-mail:** sg7kf@mail.umkc.edu
 
-#ICP1
-
 ## Question 1
 
 * WebStorm installed on machine
