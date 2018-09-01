@@ -1,0 +1,33 @@
+**Name:** Saketh Garuda
+**Class ID:** 16
+**E-mail:** sg7kf@mail.umkc.edu
+
+## Question 1
+
+* Building the rock, paper and scissors game using Javascript.
+* Create a index html page where user can able to play the game.
+
+### Screenshots
+
+### 
+
+![]()
+
+### 
+
+![]()
+
+## Question 2
+
+* Creating a responsive webpage and observing the responsiveness of the website.
+* Include bootstrap elements to build the responsive website.
+
+### Screenshots
+
+### 
+
+![]()
+
+# YouTube Link
+
+https://youtu.be/
