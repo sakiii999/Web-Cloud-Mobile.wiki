@@ -24,6 +24,51 @@ We’ve followed different approaches to building a good responsive e-commerce w
 
 # Workflow
 
+
+## Login Page
+
+![](https://github.com/sakiii999/Web-Cloud-Mobile/blob/master/Lab%20Assignment%201/Documentation/LoginPage.png)
+
+## Registration Page
+
+![](https://github.com/sakiii999/Web-Cloud-Mobile/blob/master/Lab%20Assignment%201/Documentation/RegistrationPage.png)
+
+## Local Storage Code
+
+![](https://github.com/sakiii999/Web-Cloud-Mobile/blob/master/Lab%20Assignment%201/Documentation/Local%20Storage%20Code.png)
+
+## Local Storage Error
+
+![](https://github.com/sakiii999/Web-Cloud-Mobile/blob/master/Lab%20Assignment%201/Documentation/LocalStorageError.png)
+
+## Home Page
+
+![](https://github.com/sakiii999/Web-Cloud-Mobile/blob/master/Lab%20Assignment%201/Documentation/HomePage.png)
+
+## All Products Page
+
+![](https://github.com/sakiii999/Web-Cloud-Mobile/blob/master/Lab%20Assignment%201/Documentation/AllProductsPage.png)
+
+## Men Page
+
+![](https://github.com/sakiii999/Web-Cloud-Mobile/blob/master/Lab%20Assignment%201/Documentation/MenPage.png)
+
+## Women Page
+
+![](https://github.com/sakiii999/Web-Cloud-Mobile/blob/master/Lab%20Assignment%201/Documentation/WomenPage.png)
+
+## Watches Page
+
+![](https://github.com/sakiii999/Web-Cloud-Mobile/blob/master/Lab%20Assignment%201/Documentation/WatchesPage.png)
+
+## Shoes Page
+
+![](https://github.com/sakiii999/Web-Cloud-Mobile/blob/master/Lab%20Assignment%201/Documentation/ShoesPage.png)
+
+## Checkout Page
+
+![](https://github.com/sakiii999/Web-Cloud-Mobile/blob/master/Lab%20Assignment%201/Documentation/CheckoutPage.png)
+
 # Discussion
 
 The e-commerce web application can be accessed using Google Chrome and Mozilla Firefox by a user. A new user must register for accessing the features of e-commerce web application. If a user is already registered, then he/she can directly login to the page using login.html. The user credentials are authenticated using local storage function of HTML5 and validated using Javascript methods.
@@ -40,6 +85,8 @@ He/she can navigate through windows using the tab and purchase following items o
 
 A multi responsive e-commerce web application is build using Bootstrap and HTML5 successfully by end of this lab assignment. Here are some references taken for completion of assignment,
 
+* http://getbootstrap.com
+* https://www.w3schools.com/js/
+* https://www.html5rocks.com/en/
 
 # YouTube Link
-
