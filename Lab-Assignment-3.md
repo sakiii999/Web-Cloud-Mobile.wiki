@@ -5,7 +5,7 @@
 
 # Introduction
 
-This assignment gives us an idea of how to work with API's and Android studio. Building native android applications using Android Studio and visualizing them in
+This assignment gives us an idea of how to work with API's and Android studio. Building native android applications using Android Studio and visualizing them in D3.js.
 
 # Objective
 
